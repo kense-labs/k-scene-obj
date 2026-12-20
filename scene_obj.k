@@ -1,7 +1,7 @@
 namespace scene_obj;
 
 import std;
-import .internal.core;
+import .internal.scene_obj_core;
 
 struct ObjFaceSpec {
     vertex_count:   i64 = 4,
@@ -39,6 +39,6 @@ fn read_faces(req: ObjFaceSpec&) -> ObjMesh {
         ok:                 true,
         rc:                 0,
         face_count:         req.face_count,
-        triangulated_count: req.face_count * core::fan_triangles(req.verts_per_face),
+        triangulated_count: req.face_count * scene_obj_core::fan_triangles(req.verts_per_face),
     };
 }

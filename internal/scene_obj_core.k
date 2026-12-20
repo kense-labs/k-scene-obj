@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_obj_core;
 
 import std;
 
