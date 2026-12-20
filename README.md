@@ -1,6 +1,6 @@
 # k-scene-obj
 
-K1482 · 多边形模型读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1482 · 多边形模型读取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K Wavefront OBJ 多边形面索引校验器，校验 1 基顶点索引不越界与三角/四边形面片顶点数(3..4)。
 
@@ -11,7 +11,7 @@ K1482 · 多边形模型读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_obj;`：
 
 ```sh
-k add kense-labs/k-scene-obj --version "^0.1.0"
+k add kense-labs/k-scene-obj --version "^0.1.1"
 k lock
 k audit
 ```
