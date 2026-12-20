@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K Wavefront OBJ 多边形面索引校验器，校验 1 基顶点索引不越界与三角/四边形面片顶点数(3..4)。",
+  "domain": "顶点数、面顶点数(2..5)与最大引用索引共 24 组 OBJ 验证。",
+  "mutant": [
+    "    if req.max_ref_idx < 1 || req.max_ref_idx > req.vertex_count {",
+    "    if req.max_ref_idx < 1 || req.max_ref_idx > req.vertex_count + 1 {"
+  ]
+}
