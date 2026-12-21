@@ -17,7 +17,7 @@ struct ObjMesh {
     triangulated_count: i64  = 0,
 }
 
-fn obj_diagnostic(rc: i64) -> const u8[:] {
+inline fn obj_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_vertex_or_face_count"; }
     if rc == 2 { return "invalid_polygon_arity"; }
@@ -25,7 +25,7 @@ fn obj_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn read_faces(req: ObjFaceSpec&) -> ObjMesh {
+inline fn read_faces(req: ObjFaceSpec&) -> ObjMesh {
     if req.vertex_count <= 0 || req.face_count <= 0 {
         return ObjMesh { ok: false, rc: 1, .. };
     }
